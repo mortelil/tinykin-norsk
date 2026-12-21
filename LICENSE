@@ -1,0 +1,13 @@
+Rettigheter og ansvar
+
+Dette er en uoffisiell fanoversettelse av Tinykin. Prosjektet er uavhengig av utvikleren og utgiveren.
+
+Spillets rettighetshavere beholder alle rettigheter til originalspillet, inkludert navn, figurer, tekst, bilder og lyd. Du trenger din egen spillkopi. Tredjepartsverktøy har egne vilkår.
+
+Du kan installere og bruke oversettelsen til egen spilling. Det gis ingen generell tillatelse til videre distribusjon. Rettigheter som allerede er gitt, berøres ikke.
+
+Oversettelsen leveres uten garanti. Så langt gjeldende lov tillater det, fraskriver vi oss ansvar for skade eller tap ved bruk, inkludert tap av lagrede spill.
+
+Selve installatørkoden i installer/ har MIT-lisens, se https://github.com/mortelil/spill-pa-norsk-installer/blob/v0.1.0/LICENSE.
+Medfølgende tredjepartsbiblioteker beholder sine egne lisenser og er ikke
+underlagt begrensningen på videre distribusjon av oversettelsen.

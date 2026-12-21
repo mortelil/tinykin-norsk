@@ -1,0 +1,3 @@
+[submodule "installer/shared"]
+	path = installer/shared
+	url = https://github.com/mortelil/spill-pa-norsk-installer.git

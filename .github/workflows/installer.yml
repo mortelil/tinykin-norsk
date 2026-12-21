@@ -1,0 +1,48 @@
+name: Installer Windows og Linux
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-22.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: installer/shared/requirements.txt
+      - name: Linux GUI system libraries
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libegl1 libopengl0 libxcb-cursor0 libxkbcommon-x11-0
+      - run: python -m pip install -r installer/requirements.txt
+      - run: python -m unittest discover -s installer/shared/tests -v
+      - run: python installer/package.py --gui
+      - run: python -m unittest discover -s tests -v
+      - name: Start ferdig GUI uten å endre spillfiler
+        shell: python
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          import subprocess, sys, tempfile
+          from pathlib import Path
+          suffix = '.exe' if sys.platform == 'win32' else ''
+          executable = Path('installer/native/Tinykin-Norsk/Spill-pa-norsk' + suffix).resolve()
+          with tempfile.TemporaryDirectory() as folder:
+              subprocess.run([str(executable), '--smoke-test'], cwd=folder, check=True, timeout=90)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tinykin-installer-${{ matrix.os }}
+          path: dist/*
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,57 @@
+[
+  {
+    "name": "bepinex.zip",
+    "url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip",
+    "sha256": "6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755"
+  },
+  {
+    "name": "BepInEx-MIT.txt",
+    "url": "https://raw.githubusercontent.com/BepInEx/BepInEx/v5.4.23.6/LICENSE",
+    "sha256": "e6e534ef6f4347b6449407ee046a3d09cb0174c6f688c996ad0bed94b74b3933"
+  },
+  {
+    "name": "Doorstop-LGPL-2.1.txt",
+    "url": "https://raw.githubusercontent.com/NeighTools/UnityDoorstop/1c3ece1f1e6c20f4aa74d5402baabf8a0098d282/LICENSE",
+    "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+  },
+  {
+    "name": "HarmonyX-MIT.txt",
+    "url": "https://raw.githubusercontent.com/BepInEx/HarmonyX/31d794f3affce55fa87c99efac7dae23a126cf52/LICENSE",
+    "sha256": "7e54ab4766ef78637a05fb3454663a66de6bb960dbd4c7088890ed76b0844f36"
+  },
+  {
+    "name": "Harmony-MIT.txt",
+    "url": "https://raw.githubusercontent.com/BepInEx/HarmonyX/31d794f3affce55fa87c99efac7dae23a126cf52/LICENSE.Harmony",
+    "sha256": "27e65b8adeedd73c2f76088346efa3756a00e4e88cca5ace0c196ce1733ef570"
+  },
+  {
+    "name": "MonoMod-MIT.txt",
+    "url": "https://raw.githubusercontent.com/MonoMod/MonoMod/ede81f48924d58abf05359409fad740fe2b0dfb5/LICENSE",
+    "sha256": "0b64833222e3c6a426ad29362d26334619fe02eaf2b89ea9c37805521896c920"
+  },
+  {
+    "name": "Cecil-MIT.txt",
+    "url": "https://raw.githubusercontent.com/jbevain/cecil/98ec890d44643ad88d573e97be0e120435eda732/LICENSE.txt",
+    "sha256": "13d58ecbed676511c0c4c4009bff107025e50007ff5e7901dc562700ec62509e"
+  },
+  {
+    "name": "UnityDoorstop-source.zip",
+    "url": "https://codeload.github.com/NeighTools/UnityDoorstop/zip/1c3ece1f1e6c20f4aa74d5402baabf8a0098d282",
+    "sha256": "50ba7c659284f3aea765ac98b6283c6cd8b242a1886ba53f84a109fe108aa052"
+  },
+  {
+    "name": "Python-3.12-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/LICENSE",
+    "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+  },
+  {
+    "name": "OpenSSL-3.0-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.0.16/LICENSE.txt",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+  },
+  {
+    "name": "OpenSSL-3.5-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.9/LICENSE.txt",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+  }
+]

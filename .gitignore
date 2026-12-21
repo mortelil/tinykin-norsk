@@ -1,0 +1,9 @@
+local/
+.venv/
+__pycache__/
+dist/
+installer/bundle/
+installer/inputs/
+installer/build/
+installer/native/
+installer/*.spec

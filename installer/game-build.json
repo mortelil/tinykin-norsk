@@ -1,0 +1,9 @@
+{
+  "steam_build": "10185644",
+  "game_version": "1.2.1848",
+  "files": {
+    "Tinykin_Data/Managed/Game.dll": "32d8f41f78a1ea976330d2250896ba526971b4dfb2ea3e8ce022e192ca1ed886",
+    "Tinykin_Data/Managed/I2Localization.dll": "b62d0705e85155e21d31fa75656568d7abc3a8ce75e39f950460fc54d711d74d",
+    "Tinykin_Data/resources.assets": "c36a532644e9c1251252ac35a92ac2e3cb454c0b3665db4f0151b84ffc21158d"
+  }
+}
