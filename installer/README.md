@@ -14,3 +14,5 @@ Windows-bygg gjøres på Windows og Linux-bygg på Linux. GitHub Actions bygger 
 For å kompilere selve tillegget på nytt: legg egne spillfiler fra riktig bygg og BepInEx-biblioteker i `local/game`, gjør uttrekk med `scripts/kartlegg.py`, installer .NET SDK 8 og kjør `python installer/package.py --refresh-plugin`. Dette oppdaterer `prebuilt/` og låsefila. Kilde- og språkfiler må holdes synkronisert med den kompilerte utgaven.
 
 `python installer/package.py` bygger payload og manuell ZIP. `--gui` bygger også den grafiske installatøren. Ferdige filer ligger i `dist/`.
+
+Se også [teknisk vedlikehold](../VEDLIKEHOLD.md) for tekstformat, språkvalg og oppdatering av tillegget, og [testgrunnlaget](../TESTING.md) for relevante regresjonsprøver.

@@ -10,6 +10,10 @@ For Steam-bygg **10185644**. [Installasjon og Proton](installer/BRUK.md) · [Spr
 
 Uoffisiell fanoversettelse. Du trenger egen spillkopi. [Rettigheter](LICENSE).
 
+## Vedlikehold
+
+[Teknisk veiledning](VEDLIKEHOLD.md) · [Testgrunnlag og regresjonskontroll](TESTING.md).
+
 ## Skjermbilder
 
 ![Norske innstillinger med Norsk bokmål som eget språkvalg](skjermbilder/norsk-innstillingsmeny.png)
